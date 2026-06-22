@@ -1,0 +1,13 @@
+# Carpeta de datos (excede el límite de tamaño de archivo de GitHub de 100 MB)
+Data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
